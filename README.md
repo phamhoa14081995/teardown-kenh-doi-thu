@@ -10,3 +10,15 @@ Skill Claude Code để mổ xẻ (teardown) một kênh đối thủ hoặc kê
 - `nhat-ky-teardown.md`: sổ các lần teardown đã làm.
 
 Ảnh trong `vi-du/` là ảnh chụp nội dung công khai của kênh được phân tích, dùng để minh hoạ phân tích; bản quyền thuộc chủ kênh. Tên người bình luận đã được che.
+
+## Cài đặt
+
+Dùng Claude Code: tải skill về đúng thư mục skill của máy.
+
+```bash
+git clone https://github.com/PhongMenly/teardown-kenh-doi-thu ~/.claude/skills/teardown-kenh-doi-thu
+```
+
+Trên Windows thư mục là `%USERPROFILE%\.claude\skills	eardown-kenh-doi-thu`. Không dùng git thì bấm **Code**, chọn **Download ZIP** rồi giải nén vào thư mục đó. Cập nhật sau này: vào thư mục skill chạy `git pull`.
+
+Khi dùng, nói với Claude "teardown kênh <tên hoặc link>". Skill chỉ đọc nội dung công khai, không cần mật khẩu của bạn; nếu cần đăng nhập vào mạng xã hội thì bạn tự đăng nhập trong trình duyệt.

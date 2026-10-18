@@ -30,7 +30,7 @@ Thiếu cái nào thì chỉ hỏi đúng cái đó. Đã có đủ thì làm lu
 - **Không** nhắn tin, bình luận, theo dõi, mua hàng, đăng ký form của đối thủ. Việc nào cần thì ghi vào mục 12 và hỏi Phong trước.
 - Không tải video về máy khi chưa xin phép. Chỉ vẽ khung đang phát lên lớp phủ rồi chụp.
 - Ẩn danh người bình luận. Không ghi email, số điện thoại, mật khẩu, tên cá nhân.
-- Làm việc ở **tab riêng** (id không thuộc `tab-map.json`, ví dụ tab-7 trở lên), mỗi lệnh trình duyệt phải có `tabId`. Thao tác cách nhau vài giây như người thật.
+- Làm việc ở **tab riêng** (một tab mới mở, không dùng chung với tab người dùng đang xem), mỗi lệnh trình duyệt phải có `tabId`. Thao tác cách nhau vài giây như người thật.
 - Khi Phong đang xem cùng tab, trang có thể tự cuộn lệch. Làm ở tab riêng của em và chụp màn hình ngay trước khi bấm.
 
 ## Quy trình 8 bước
@@ -50,16 +50,16 @@ Cuối cùng phân ba cột: **xác nhận / suy luận / chưa biết**.
 
 ## Dựng báo cáo
 
-1. Tạo thư mục `D:\XÂY AI AGENT\teardown-<ten-kenh>\` có `img/`.
+1. Tạo thư mục `teardown-<ten-kenh>/` (trong thư mục làm việc hiện tại của em) có `img/`.
 2. Chép `assets/mau-bao-cao.html` thành `bao-cao-teardown-<ten-kenh>.html`, thay mọi `{{...}}`, điền 13 mục theo `references/cau-truc-bao-cao.md`.
 3. Chụp ảnh đặt vào `img/`, khoanh đỏ theo toạ độ phần trăm.
 4. Tạo bản một file (ảnh nhúng base64) để gửi đi, và `teardown-<ten-kenh>.md` tóm tắt chữ.
 
-Xem báo cáo trên máy: thêm một mục vào `D:\XÂY AI AGENT\.claude\launch.json`:
+Xem báo cáo trên máy: mở thẳng file `.html` bằng trình duyệt, hoặc chạy máy chủ cục bộ (cần Python 3) ngay trong thư mục báo cáo:
 
-```json
-{ "name": "teardown-<ten-kenh>", "runtimeExecutable": "python",
-  "runtimeArgs": ["-m", "http.server", "<cong>", "--directory", "D:\\XÂY AI AGENT\\teardown-<ten-kenh>"], "port": <cong> }
+```bash
+cd teardown-<ten-kenh>
+python -m http.server <cong>
 ```
 
 Mở `http://localhost:<cong>/bao-cao-teardown-<ten-kenh>.html#s1`. Cổng bản Zara là 8791, chọn cổng khác nếu đã dùng.
